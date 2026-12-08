@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:42:54.062Z",
+  "updatedAt": "2026-12-08T08:06:08.001Z",
   "games": [
     {
       "id": "dying-light",
@@ -13,7 +13,7 @@
           "oldAmount": 1488,
           "amount": 1488,
           "discount": "",
-          "updatedAt": "2026-12-07T22:42:54.396Z"
+          "updatedAt": "2026-12-08T08:06:08.181Z"
         },
         "UA": {
           "sourceCurrency": "UAH",
@@ -22,7 +22,7 @@
           "oldAmount": 838,
           "amount": 838,
           "discount": "",
-          "updatedAt": "2026-12-07T22:42:54.532Z"
+          "updatedAt": "2026-12-08T08:06:08.235Z"
         },
         "IN": {
           "sourceCurrency": "INR",
@@ -31,7 +31,7 @@
           "oldAmount": 1619,
           "amount": 1619,
           "discount": "",
-          "updatedAt": "2026-12-07T22:42:54.659Z"
+          "updatedAt": "2026-12-08T08:06:08.298Z"
         },
         "TR": {
           "sourceCurrency": "USD",
@@ -40,7 +40,7 @@
           "oldAmount": 1728,
           "amount": 1728,
           "discount": "",
-          "updatedAt": "2026-12-07T22:42:54.772Z"
+          "updatedAt": "2026-12-08T08:06:08.365Z"
         }
       }
     }
